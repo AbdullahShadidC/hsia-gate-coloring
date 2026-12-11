@@ -1,0 +1,23 @@
+days 365, gates = omega of the schedule (mean 10.87)
+rule    clashes  moves  waited  wait-min  max-wait | stay: waited  wait-min
+first     20.09  20.85    1.16      11.8      3.0 |   27.31    855.7
+lazy      10.38  12.87    1.16      11.8      3.0 |   11.81    320.5
+random    12.61  14.76    1.16      11.8      3.0 |   13.98    361.6
+idle       6.92   9.82    1.16      11.8      3.0 |    7.08    185.8
+optP       6.91   9.78    1.16      11.8      3.0 |    7.17    188.4
+  idle vs first moves: reduction 52.9% week CI [47.8%, 58.2%]  better 0.973 worse 0.014
+  idle vs first wait-min: reduction 0.0% week CI [0.0%, 0.0%]  better 0.000 worse 0.000
+  idle vs first stay-waited: reduction 74.1% week CI [70.7%, 77.5%]  better 0.997 worse 0.003
+  idle vs first stay-wait-min: reduction 78.3% week CI [75.5%, 81.1%]  better 0.997 worse 0.003
+  idle vs random moves: reduction 33.5% week CI [29.1%, 38.4%]  better 0.964 worse 0.036
+  idle vs random wait-min: reduction 0.0% week CI [0.0%, 0.0%]  better 0.000 worse 0.000
+  idle vs random stay-waited: reduction 49.4% week CI [44.9%, 54.4%]  better 0.995 worse 0.005
+  idle vs random stay-wait-min: reduction 48.6% week CI [43.9%, 54.0%]  better 0.989 worse 0.011
+  idle vs lazy moves: reduction 23.7% week CI [20.3%, 27.6%]  better 0.808 worse 0.115
+  idle vs lazy wait-min: reduction 0.0% week CI [0.0%, 0.0%]  better 0.000 worse 0.000
+  idle vs lazy stay-waited: reduction 40.1% week CI [36.6%, 44.0%]  better 0.899 worse 0.022
+  idle vs lazy stay-wait-min: reduction 42.0% week CI [37.6%, 46.8%]  better 0.907 worse 0.058
+  optP vs idle moves: reduction 0.4% week CI [-1.7%, 2.4%]  better 0.356 worse 0.362
+  optP vs idle wait-min: reduction 0.0% week CI [0.0%, 0.0%]  better 0.000 worse 0.000
+  optP vs idle stay-waited: reduction -1.3% week CI [-3.4%, 0.9%]  better 0.318 worse 0.359
+  optP vs idle stay-wait-min: reduction -1.4% week CI [-4.8%, 2.0%]  better 0.405 worse 0.471

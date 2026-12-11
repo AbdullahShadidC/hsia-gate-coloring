@@ -1,0 +1,16 @@
+Flights: 20  conflict edges: 41
+lambda_max = 5.2965, lambda_min = -2.1360
+Hoffman:  chi >= 3.4797
+Ando-Lin: chi >= 4.0205
+Wilf:     chi <= 6.2965
+Components: 4
+Maximal cliques: [[1, 2, 3, 4], [2, 3, 4, 5, 6, 7], [8], [9, 10, 11, 12], [11, 12, 13], [12, 13, 14, 15, 16], [14, 15, 16, 17], [18, 19, 20]]
+Status: Optimal  gates: 6
+MILP conflict-free
+LE-idle conflict-free
+G1: [1, 7, 13, 19]
+G2: [2, 8, 14, 20]
+G3: [3, 9, 15]
+G4: [4, 10, 16]
+G5: [5, 11, 17]
+G6: [6, 12, 18]

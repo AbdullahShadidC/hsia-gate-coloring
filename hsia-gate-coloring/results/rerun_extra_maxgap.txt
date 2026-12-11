@@ -1,0 +1,3 @@
+max-min-gap t*: median 0.0, mean 4.1, share of days with t*=0: 0.578
+plan from extended windows: LE-first 17.69 clashes/day, LE-idle 6.92
+LE-idle's smallest gap equals t* on 365 of 365 days

@@ -1,0 +1,2 @@
+plans checked 1558641 majorization failures 0 instances where LE-idle misses the best smallest inner gap 0
+gaps only, 400 instances: a plan beats LE-idle on the range of gaps in 248, on the variance in 254, on the smallest gap in 0

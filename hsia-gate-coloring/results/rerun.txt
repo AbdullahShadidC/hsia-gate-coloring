@@ -1,0 +1,24 @@
+days 365  mean flights 86.5  mean gates 10.87
+  first   clashes/day  20.09  total    7333
+  lazy    clashes/day  10.38  total    3788
+  random  clashes/day  12.61  total    4601
+  idle    clashes/day   6.92  total    2524
+  risk    clashes/day   6.70  total    2445
+  optP    clashes/day   6.91  total    2523
+  optA    clashes/day   6.39  total    2333
+  hind    clashes/day   2.12  total     773
+  phys first   20.28
+  phys lazy    10.10
+  phys idle     6.44
+  phys optP     6.43
+  expected (pooled model): first 21.22 idle 8.64 optP 8.64; idle within 0.0101 of optP (max rel gap 0.0011)
+  idle vs first: reduction 65.6%  95% CI [63.3%, 67.8%]  better on 1.000, worse on 0.000 of days
+  idle vs random: reduction 45.1%  95% CI [42.7%, 47.7%]  better on 1.000, worse on 0.000 of days
+  idle vs lazy: reduction 33.4%  95% CI [30.8%, 36.1%]  better on 0.877, worse on 0.025 of days
+  optA vs idle: reduction 7.6%  95% CI [5.4%, 9.7%]  better on 0.488, worse on 0.211 of days
+  risk vs idle: reduction 3.1%  95% CI [1.4%, 4.9%]  better on 0.386, worse on 0.236 of days
+  hind vs idle: reduction 69.4%  95% CI [67.4%, 71.3%]  better on 0.978, worse on 0.000 of days
+  chi range 7-20 mean 10.87
+  Hoffman exact 0 days, mean shortfall 6.12; Ando-Lin exact 0, mean shortfall 5.26, Ando-Lin > Hoffman on 293 days
+  Wilf exact 27 days (7.4%), mean excess 1.90, max ratio 1.44, violations of 2chi-2: 0, max lmax/(omega-1) 1.616
+  omega(actual) != omega(sched) on 271 days, diff range -8..9

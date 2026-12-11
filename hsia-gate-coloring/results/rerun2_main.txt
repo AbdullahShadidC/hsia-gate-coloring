@@ -1,0 +1,19 @@
+days 365; LE-risk old (one-sided) 6.70/day, new (difference) 6.75/day, total 2464
+  idle vs first: reduction 65.6%  week-block CI [61.4%, 69.6%]  day CI [63.3%, 67.8%]  better 1.000 worse 0.000
+  idle vs random: reduction 45.1%  week-block CI [40.8%, 49.9%]  day CI [42.7%, 47.7%]  better 1.000 worse 0.000
+  idle vs lazy: reduction 33.4%  week-block CI [30.2%, 37.1%]  day CI [30.8%, 36.1%]  better 0.877 worse 0.025
+  optA vs idle: reduction 7.6%  week-block CI [5.3%, 10.1%]  day CI [5.4%, 9.7%]  better 0.488 worse 0.211
+  risk2 vs idle: reduction 2.4%  week-block CI [0.2%, 4.4%]  day CI [0.3%, 4.5%]  better 0.386 worse 0.282
+  risk vs idle: reduction 3.1%  week-block CI [1.1%, 5.1%]  day CI [1.4%, 4.9%]  better 0.386 worse 0.236
+  hind vs idle: reduction 69.4%  week-block CI [67.4%, 71.5%]  day CI [67.4%, 71.3%]  better 0.978 worse 0.000
+  optP vs idle: reduction 0.0%  week-block CI [-1.6%, 1.5%]  day CI [-1.6%, 1.7%]  better 0.299 worse 0.312
+  Hoffman whole    : mean real 4.27, mean bound 4.75, exact 0 days, mean shortfall 6.12, max 7
+  Hoffman per comp : mean real 4.38, mean bound 4.82, exact 0 days, mean shortfall 6.05, max 7
+  AL s+/s- whole   : mean real 5.10, mean bound 5.61, exact 0 days, mean shortfall 5.26, max 7
+  AL max whole     : mean real 5.10, mean bound 5.61, exact 0 days, mean shortfall 5.26, max 7
+  AL max per comp  : mean real 5.36, mean bound 5.85, exact 0 days, mean shortfall 5.02, max 8
+  per-comp Hoffman > whole (rounded) on 27 days; per-comp AL > whole AL on 83 days
+  s-/s+ ratio larger on 0 days
+  AL vs Hoffman (whole): real AL>H on 360 days, rounded AL>H on 293, rounded equal 70, rounded AL<H 2
+  AL vs Hoffman (per comp): real AL>H on 363 days, rounded AL>H on 323, rounded equal 41, rounded AL<H 1
+  components per day: mean 2.87, range 1-7
